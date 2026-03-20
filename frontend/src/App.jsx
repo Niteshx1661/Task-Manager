@@ -40,7 +40,7 @@ import axios from "axios";
 import TaskForm from "./components/TaskForm";
 import TaskList from "./components/TaskList";
 
-const API = "http://localhost:5000/api/tasks";
+const API = "https://task-manager-backend-ay3d.onrender.com/api/tasks";
 
 function App() {
   const [tasks, setTasks] = useState([]);

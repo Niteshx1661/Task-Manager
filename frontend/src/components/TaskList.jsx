@@ -63,7 +63,7 @@
 
 import axios from "axios";
 
-const API = "http://localhost:5000/api/tasks";
+const API = "https://task-manager-backend-ay3d.onrender.com/api/tasks";
 
 function TaskList({ tasks, fetchTasks }) {
 
